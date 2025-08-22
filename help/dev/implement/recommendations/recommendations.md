@@ -42,6 +42,10 @@ To deliver high-quality recommendations, [!UICONTROL Target] must know about the
 |Entities API|Call an API to send to-the-minute updates for a single item.|For sending updates as they happen about one item at a time. For sending information that changes frequently (for example price, inventory/stock level).|See the [Entities API developer documentation](https://developer.adobe.com/target/administer/recommendations-api/#tag/Entities).|
 |Pass updates on the page|Send to-the-minute updates for a single item using JavaScript on the page or using the Delivery API.|For sending updates as they happen about one item at a time. For sending information that changes frequently (for example price, inventory/stock level).|See [Item views/product pages](#item-views-or-product-pages) below.|
 
+>[!WARNING]
+>
+>**Use caution when updating your recommendations catalog through the Delivery API.** Because the Delivery API is public, avoid using it to populate clickable items on the recommendations catalog to prevent the risk of polluting your catalog with unvalidated content. The Delivery API should only be used to update catalog items that change frequently and have a predefined format that can be easily validated on your website, such as price and stock level. Catalog updates through the Delivery API can be disabled through customer support if needed.
+
 Most customers should implement at least one feed. You can then choose to complement your feed with updates for frequently changed attributes or items using either the Entities API or on-the-page method.
 
 ## 3. Pass behavioral information and context
